@@ -1,5 +1,7 @@
 # MSRHGNN Prediction
 
+> **Publication:** *Engineering Applications of Artificial Intelligence* (2026). [Read the paper](https://doi.org/10.1016/j.engappai.2025.113217).
+
 ## What it does
 
 Train and evaluate a model for drug–disease associations using drug, disease
